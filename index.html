@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مطعم الشرفة - لوكس تيراس | تجربة طعام فاخرة في أجواء تراس مفتوح وقت الغروب - الرياض">
+    <meta name="keywords" content="مطعم الشرفة، لوكس تيراس، مطعم الرياض، مشاوي، أطباق عربية، حجز مطعم">
+    <meta property="og:title" content="مطعم الشرفة - لوكس تيراس | الرياض">
+    <meta property="og:description" content="تجربة طعام فاخرة في أجواء تراس مفتوح وقت الغروب">
+    <meta property="og:type" content="website">
+    <title>مطعم الشرفة - لوكس تيراس | Lux Terrace Riyadh</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <button class="lang-toggle" id="langToggle" aria-label="تبديل اللغة">EN</button>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-ar">مطعم الشرفة</span>
+                <span class="logo-en">Al Shurfa</span>
+                <span class="logo-sub">لوكس تيراس</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="القائمة">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#hero" data-i18n="nav-home">الرئيسية</a></li>
+                <li><a href="#about" data-i18n="nav-about">من نحن</a></li>
+                <li><a href="#menu" data-i18n="nav-menu">المنيو</a></li>
+                <li><a href="#reservations" data-i18n="nav-reserve">الحجوزات</a></li>
+                <li><a href="#location" data-i18n="nav-location">الموقع</a></li>
+                <li><a href="#reviews" data-i18n="nav-reviews">آراء العملاء</a></li>
+                <li><a href="#contact" data-i18n="nav-contact">التواصل</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80" alt="تراس المطعم وقت الغروب" fetchpriority="high">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-tagline" data-i18n="hero-tagline">تجربة فاخرة تحت النجوم</p>
+            <h1 class="hero-title">
+                <span class="title-ar" data-i18n="hero-title">مطعم الشرفة</span>
+                <span class="title-sub" data-i18n="hero-subtitle">لوكس تيراس</span>
+            </h1>
+            <p class="hero-desc" data-i18n="hero-desc">استمتع بأطباقنا الفاخرة في أجواء تراس مفتوح مع إطلالة ساحرة وقت الغروب</p>
+            <div class="hero-cta">
+                <a href="#reservations" class="btn btn-primary" data-i18n="btn-book">احجز الآن</a>
+                <a href="#menu" class="btn btn-outline" data-i18n="btn-menu">شاهد المنيو</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span data-i18n="scroll">اكتشف المزيد</span>
+            <div class="scroll-indicator"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="أجواء المطعم" loading="lazy">
+                </div>
+                <div class="about-content">
+                    <span class="section-tag" data-i18n="about-tag">من نحن</span>
+                    <h2 class="section-title" data-i18n="about-title">تجربة تستحق الذكرى</h2>
+                    <p class="about-text" data-i18n="about-p1">مطعم الشرفة – لوكس تيراس يمثل رحلة طعام راقية في قلب الرياض. تراسنا المفتوح يمنحك إطلالة ساحرة مع أجواء حميمة تناسب العائلات والأصدقاء.</p>
+                    <p class="about-text" data-i18n="about-p2">نقدم تشكيلة متنوعة من المشاوي والأطباق العربية والعالمية، مع اهتمام دقيق بالجودة والعرض الفاخر. كل وجبة عندنا قصة تُروى.</p>
+                    <div class="about-features">
+                        <span class="feature" data-i18n="feat-terrace">تراس مفتوح</span>
+                        <span class="feature" data-i18n="feat-family">مناسب للعائلات</span>
+                        <span class="feature" data-i18n="feat-sunset">إطلالة الغروب</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <span class="section-tag" data-i18n="menu-tag">المنيو</span>
+            <h2 class="section-title" data-i18n="menu-title">تشكيلتنا المميزة</h2>
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="grills" data-i18n="cat-grills">مشاوي</button>
+                <button class="menu-tab" data-category="arabic" data-i18n="cat-arabic">أطباق عربية</button>
+                <button class="menu-tab" data-category="international" data-i18n="cat-international">أطباق عالمية</button>
+                <button class="menu-tab" data-category="drinks" data-i18n="cat-drinks">مشروبات</button>
+                <button class="menu-tab" data-category="desserts" data-i18n="cat-desserts">حلويات</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Grills -->
+                <article class="menu-item" data-category="grills">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="لحم مشوي" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item1-name">كباب لحم مشوي</h3>
+                        <p data-i18n="item1-desc">قطع لحم طرية مع توابل خاصة</p>
+                        <span class="price">75 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="grills">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=600&q=80" alt="دجاج مشوي" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item2-name">دجاج مشوي مع أرز</h3>
+                        <p data-i18n="item2-desc">نصف دجاج مع أرز بسمتي وعصير ليمون</p>
+                        <span class="price">65 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="grills">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1529694157872-4e0c0f3b238b?w=600&q=80" alt="شيش طاووق" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item3-name">شيش طاووق</h3>
+                        <p data-i18n="item3-desc">دجاج متبل على الفحم مع صلصة الثوم</p>
+                        <span class="price">55 ر.س</span>
+                    </div>
+                </article>
+                <!-- Arabic -->
+                <article class="menu-item" data-category="arabic">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80" alt="مندي" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item4-name">مندي لحم</h3>
+                        <p data-i18n="item4-desc">لحم يمني تقليدي مع أرز بسمتي</p>
+                        <span class="price">85 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="arabic">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80" alt="كبسة" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item5-name">كبسة دجاج</h3>
+                        <p data-i18n="item5-desc">أرز كبسة بالبهارات مع دجاج طري</p>
+                        <span class="price">70 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="arabic">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&q=80" alt="فتة" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item6-name">فتة لحم</h3>
+                        <p data-i18n="item6-desc">خبز مقلي مع لحم ولبن و صنوبر</p>
+                        <span class="price">60 ر.س</span>
+                    </div>
+                </article>
+                <!-- International -->
+                <article class="menu-item" data-category="international">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="بيتزا" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item7-name">بيتزا مارغريتا</h3>
+                        <p data-i18n="item7-desc">عجينة رقيقة مع طماطم وموتزاريلا</p>
+                        <span class="price">45 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="international">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80" alt="برجر" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item8-name">برجر لحم فاخر</h3>
+                        <p data-i18n="item8-desc">برجر أنجوس مع جبنة وسلطة</p>
+                        <span class="price">55 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="international">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600&q=80" alt="ستيك" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item9-name">ستيك ريب آي</h3>
+                        <p data-i18n="item9-desc">لحم بقري فاخر مع صلصة الفلفل</p>
+                        <span class="price">120 ر.س</span>
+                    </div>
+                </article>
+                <!-- Drinks -->
+                <article class="menu-item" data-category="drinks">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600&q=80" alt="عصير طازج" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item10-name">عصائر طازجة</h3>
+                        <p data-i18n="item10-desc">برتقال، مانجو، فراولة، أناناس</p>
+                        <span class="price">25 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="drinks">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=80" alt="ليموناضة" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item11-name">ليموناضة منعنعة</h3>
+                        <p data-i18n="item11-desc">ليمون طازج مع نعناع</p>
+                        <span class="price">18 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="drinks">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&q=80" alt="قهوة عربية" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item12-name">قهوة عربية</h3>
+                        <p data-i18n="item12-desc">قهوة سعودية أصيلة مع هيل</p>
+                        <span class="price">15 ر.س</span>
+                    </div>
+                </article>
+                <!-- Desserts -->
+                <article class="menu-item" data-category="desserts">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="كنافة" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item13-name">كنافة نابلسية</h3>
+                        <p data-i18n="item13-desc">كنافة بقشطة وفستق حلبي</p>
+                        <span class="price">35 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="desserts">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600&q=80" alt="أم علي" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item14-name">أم علي</h3>
+                        <p data-i18n="item14-desc">حلى عربي تقليدي بالحليب والمكسرات</p>
+                        <span class="price">30 ر.س</span>
+                    </div>
+                </article>
+                <article class="menu-item" data-category="desserts">
+                    <div class="menu-item-img">
+                        <img src="https://images.unsplash.com/photo-1571115177-98547d1d44fc?w=600&q=80" alt="تيراميسو" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 data-i18n="item15-name">تيراميسو</h3>
+                        <p data-i18n="item15-desc">حلى إيطالي كلاسيكي بالكاكاو</p>
+                        <span class="price">40 ر.س</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section class="reservations" id="reservations">
+        <div class="container">
+            <div class="reservations-grid">
+                <div class="reservations-form-wrap">
+                    <span class="section-tag" data-i18n="reserve-tag">الحجوزات</span>
+                    <h2 class="section-title" data-i18n="reserve-title">احجز طاولتك</h2>
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="form-row">
+                            <input type="text" name="name" placeholder="الاسم" required data-i18n-placeholder="form-name">
+                            <input type="tel" name="phone" placeholder="رقم الجوال" required data-i18n-placeholder="form-phone">
+                        </div>
+                        <div class="form-row">
+                            <input type="date" name="date" required>
+                            <input type="time" name="time" required>
+                        </div>
+                        <div class="form-row">
+                            <select name="guests" required>
+                                <option value="" data-i18n="form-guests">عدد الأشخاص</option>
+                                <option value="2">2</option>
+                                <option value="4">4</option>
+                                <option value="6">6</option>
+                                <option value="8">8</option>
+                                <option value="10+">10+</option>
+                            </select>
+                        </div>
+                        <textarea name="notes" rows="3" placeholder="ملاحظات إضافية" data-i18n-placeholder="form-notes"></textarea>
+                        <button type="submit" class="btn btn-primary btn-full" data-i18n="btn-submit">إرسال الحجز</button>
+                    </form>
+                    <div class="whatsapp-cta">
+                        <a href="https://wa.me/966500000000" class="btn btn-whatsapp" target="_blank" rel="noopener" id="whatsappBtn">
+                            <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            <span data-i18n="btn-whatsapp">حجز عبر واتساب</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="reservations-image">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="طاولة مطعم" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <span class="section-tag" data-i18n="location-tag">الموقع</span>
+            <h2 class="section-title" data-i18n="location-title">اكتشف مكاننا</h2>
+            <div class="location-grid">
+                <div class="location-info">
+                    <div class="address-card">
+                        <h3 data-i18n="address-title">العنوان</h3>
+                        <p>الرياض، حي العليا، شارع الملك فهد<br>مبنى لوكس تيراس</p>
+                        <a href="tel:+966500000000" class="contact-link">+966 50 000 0000</a>
+                    </div>
+                    <div class="hours-card">
+                        <h3 data-i18n="hours-title">أوقات العمل</h3>
+                        <p>السبت - الخميس: 5:00 م - 12:00 ص<br>الجمعة: 6:00 م - 12:00 ص</p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3625.089896!2d46.6753!3d24.7136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d489399%3A0xba974d1c98e79fd3!2sRiyadh%20Saudi%20Arabia!5e0!3m2!1sen!2ssa!4v1708450000000" 
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="موقع مطعم الشرفة"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <span class="section-tag" data-i18n="reviews-tag">آراء العملاء</span>
+            <h2 class="section-title" data-i18n="reviews-title">ماذا يقول ضيوفنا</h2>
+            <div class="reviews-grid">
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="review1">أجواء رائعة وطعام لذيذ. التراس وقت الغروب تجربة لا تُنسى. أنصح بشدة!</p>
+                    <div class="review-author">
+                        <span class="name">أحمد م.</span>
+                    </div>
+                </article>
+                <article class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text" data-i18n="review2">المكان مثالي للعائلات. الخدمة متميزة والمنيو متنوع. سنعود بالتأكيد.</p>
+                    <div class="review-author">
+                        <span class="name">سارة ع.</span>
+                    </div>
+                </article>
+                <article class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text" data-i18n="review3">تجربة فاخرة بأسعار معقولة. المشاوي ممتازة والإطلالة جميلة جداً.</p>
+                    <div class="review-author">
+                        <span class="name">محمد خ.</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <span class="section-tag" data-i18n="contact-tag">التواصل</span>
+            <h2 class="section-title" data-i18n="contact-title">تواصل معنا</h2>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="https://snapchat.com" target="_blank" rel="noopener" class="social-link" aria-label="Snapchat">
+                    <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.255-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.075-.046-.149-.046-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-ar">مطعم الشرفة</span>
+                    <span class="logo-sub">لوكس تيراس</span>
+                </div>
+                <p class="footer-copy" data-i18n="footer-copy">© 2025 مطعم الشرفة - لوكس تيراس. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
